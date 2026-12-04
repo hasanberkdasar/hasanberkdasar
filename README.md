@@ -4,6 +4,9 @@
 
 **Electrical & Electronics Engineering Student · Power Electronics & PCB Design** · *Türkiye*
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hasanberkdasar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hasanberkdasar/)
+[![Email](https://img.shields.io/badge/Email-hasanberk0111%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hasanberk0111@gmail.com)
+
 [![Altium Designer 26](https://img.shields.io/badge/Altium%20Designer%2026-A5915F?style=flat-square&logo=altiumdesigner&logoColor=white)](https://github.com/hasanberkdasar/XL4015-Buck-Converter)
 [![KiCad 10](https://img.shields.io/badge/KiCad%2010-314CB0?style=flat-square&logo=kicad&logoColor=white)](https://github.com/hasanberkdasar/smart-battery-charger)
 [![MATLAB / Simulink](https://img.shields.io/badge/MATLAB%20%2F%20Simulink-0076A8?style=flat-square)](https://github.com/hasanberkdasar/XL4015-Buck-Converter/tree/main/simulation/simulink)
