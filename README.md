@@ -39,7 +39,7 @@
       <h3 align="center"><a href="https://github.com/hasanberkdasar/XL4015-Buck-Converter">XL4015E1 USB-A Buck Converter (Rev 2.0)</a></h3>
       <p align="center">
         <a href="https://github.com/hasanberkdasar/XL4015-Buck-Converter">
-          <img src="https://raw.githubusercontent.com/hasanberkdasar/XL4015-Buck-Converter/main/docs/images/pcb_3d.jpg" alt="XL4015E1 Buck Converter Rev 2.0 3D PCB" width="100%" />
+          <img src="assets/xl4015_buck_hero.jpg" alt="XL4015E1 Buck Converter Rev 2.0 3D PCB" width="100%" />
         </a>
       </p>
       <ul>
