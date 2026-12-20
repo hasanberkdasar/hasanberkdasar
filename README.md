@@ -50,17 +50,17 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/hasanberkdasar/smart-battery-charger">Smart Battery Charger (Rev 2.0)</a></h3>
+      <h3 align="center"><a href="https://github.com/hasanberkdasar/smart-battery-charger">Smart Battery Charger (Rev 2.1)</a></h3>
       <p align="center">
         <a href="https://github.com/hasanberkdasar/smart-battery-charger">
-          <img src="https://raw.githubusercontent.com/hasanberkdasar/smart-battery-charger/main/docs/images/simulink_cc_cv.png" alt="Smart Battery Charger Rev 2.0 CC/CV Simulation" width="100%" />
+          <img src="https://raw.githubusercontent.com/hasanberkdasar/smart-battery-charger/main/docs/images/pcb_v2_hero_3d.jpg" alt="Smart Battery Charger Rev 2.1 3D PCB" width="100%" />
         </a>
       </p>
       <ul>
         <li><strong>Power Stage:</strong> <code>15–24 V DC → 3.0–14.8 V / 3 A</code> (<code>80 kHz</code> PWM) for <code>1S–3S Li-ion/LiFePO4</code> &amp; <code>12 V SLA</code></li>
         <li><strong>Architecture:</strong> 6-block Altium schematic (<strong>0 ERC</strong>), non-saturating <code>BC817/BC807</code> push-pull gate driver, <code>40 V → 3.3 V</code> LDO</li>
         <li><strong>Precision &amp; Safety:</strong> 7-layer bidirectional protection (incl. reverse-battery <code>AOD409 + 4 A fuse</code>), high-side <code>INA180A2</code> (<code>1.00 V/A</code>), <code>BAT54S</code> clamps, shrouded JST-XH MCU &amp; NTC headers</li>
-        <li><strong>Simulink Verified:</strong> Smooth anti-windup <code>CC → CV → C/10</code> taper; PCB layout in progress for <strong>Rev 2.1</strong></li>
+        <li><strong>PCB &amp; Verified:</strong> <code>95 × 55 mm</code>, 2-layer <strong>2 oz Cu</strong>, Kelvin sense, unbroken bottom <code>GND</code>, <strong>0 ERC / 0 DRC</strong>, Simulink CC/CV + LTspice + STM32 C99 (<code>27/27</code> tests)</li>
       </ul>
     </td>
   </tr>
